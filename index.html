@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delanova — Manual Básico de Marca</title>
+  <meta name="description" content="Manual básico de identidad visual de Delanova Grupo Inmobiliario." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════
+  1 · HERO / CABECERA
+══════════════════════════════════════════════════════ -->
+<section class="hero dot-section" id="hero">
+  <canvas class="dots-canvas" id="heroCanvas"></canvas>
+  <div class="hero-content">
+    <img src="img/isotipo-delanova.png" alt="Isotipo Delanova" class="hero-iso" />
+    <div class="hero-wordmark">
+      <p class="hero-name">DELANOVA</p>
+      <p class="hero-tagline">GRUPO INMOBILIARIO</p>
+    </div>
+    <div class="hero-divider"></div>
+    <p class="hero-title">MANUAL BÁSICO</p>
+    <p class="hero-subtitle">IDENTIDAD VISUAL</p>
+  </div>
+  <!-- Corte diagonal inferior -->
+  <div class="hero-cut"></div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+  2 · IDENTIDAD VISUAL
+══════════════════════════════════════════════════════ -->
+<section class="section s-light iv-section" id="identidad">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-bar"></span>
+      <h2>IDENTIDAD VISUAL</h2>
+    </div>
+
+    <!-- Fila principal: logo + anotaciones SVG + cajas callout -->
+    <div class="iv-row" id="ivRow">
+      <!-- SVG overlay — las líneas se dibujan desde JS -->
+      <svg class="iv-lines-svg" id="ivSvg" aria-hidden="true">
+        <defs>
+          <marker id="dot-marker" markerWidth="6" markerHeight="6" refX="3" refY="3">
+            <circle cx="3" cy="3" r="2.5" fill="#151C2F"/>
+          </marker>
+        </defs>
+        <path class="ann-line" id="annLine1" fill="none" stroke="#151C2F" stroke-width="1.5" marker-start="url(#dot-marker)"/>
+        <path class="ann-line" id="annLine2" fill="none" stroke="#151C2F" stroke-width="1.5" marker-start="url(#dot-marker)"/>
+      </svg>
+
+      <!-- Logo (isotipo grande + wordmark) -->
+      <div class="iv-logo-col">
+        <img src="img/isotipo-delanova.png" alt="Isotipo" class="iv-iso" id="ivIso" />
+        <img src="img/logotipo-delanova.png" alt="Logotipo" class="iv-word" id="ivWord" />
+      </div>
+
+      <!-- Callout boxes -->
+      <div class="iv-ann-col">
+        <div class="ann-box ann-light" id="annBox1">
+          <strong>Isotipo</strong>
+          <p>Transmite solidez, protección y dinamismo. Úsalo como avatar o en espacios reducidos.</p>
+        </div>
+        <div class="ann-box ann-dark" id="annBox2">
+          <strong>LOGOTIPO</strong>
+          <p>El uso conjunto de Inter y Montserrat transmite una sensación de solidez y elegancia al logotipo.</p>
+        </div>
+      </div>
+      </div>
+    </div><!-- /iv-row -->
+
+    <!-- Descargar Logo Principal -->
+    <div class="logo-download-section" style="margin-top: 40px; text-align: center; background: var(--white); padding: 24px; border-radius: var(--r); border: 1px solid rgba(21,28,47,.08);">
+      <h3 style="font-family:'Montserrat',sans-serif; font-size: 1.2rem; margin-bottom: 15px; color: var(--dark);">Descargar Logotipo Oficial</h3>
+      <div style="display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap;">
+        <select id="logoFormatSelect" style="padding: 10px 16px; border: 1px solid #ccc; border-radius: 8px; font-family:'Inter',sans-serif; font-size: 0.95rem; outline: none; cursor: pointer; color: var(--dark);">
+          <option value="png">Formato PNG</option>
+          <option value="svg">Formato SVG</option>
+        </select>
+        <button class="ac-btn ac-btn-primary" onclick="handleLogoAction('copy')" style="display: flex; align-items: center; gap: 8px;">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+          Copiar Logo
+        </button>
+        <button class="ac-btn ac-btn-secondary" onclick="handleLogoAction('download')" style="display: flex; align-items: center; gap: 8px; background: transparent; border: 1px solid var(--primary); color: var(--primary);">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          Descargar
+        </button>
+      </div>
+      <p style="font-size: 0.8rem; color: var(--gray); margin-top: 12px; max-width: 400px; margin-left: auto; margin-right: auto; line-height: 1.4;">Selecciona el formato deseado en la lista desplegable antes de copiar o descargar. El formato SVG mantiene la calidad vectorial infinita.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+  3 · COLORES
+══════════════════════════════════════════════════════ -->
+<!-- ══════════════════════════════════════════════════════
+  3 · COLORES
+══════════════════════════════════════════════════════ -->
+<section class="section s-light" id="colores">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-bar"></span>
+      <h2>COLORES</h2>
+    </div>
+
+    <div class="colores-layout">
+      <!-- Primarios -->
+      <div class="colores-box-group">
+        <h3 class="colores-sub-title">Primarios</h3>
+        <div class="primarios-grid">
+          <!-- Rojo -->
+          <div class="color-item-card">
+            <div class="color-item-swatch swatch-primary-red">
+              <img src="img/isotipo-delanova.png" alt="Isotipo Delanova" class="color-item-iso invert-white" />
+            </div>
+            <div class="color-item-desc">
+              <span class="color-hex">#E3000F</span>
+              <span class="color-meta">RGB: 227, 0, 15</span>
+              <span class="color-meta">CMYK: 0, 100, 93, 11</span>
+            </div>
+          </div>
+          <!-- Azul Noche -->
+          <div class="color-item-card">
+            <div class="color-item-swatch swatch-primary-dark">
+              <img src="img/isotipo-delanova.png" alt="Isotipo Delanova" class="color-item-iso invert-white" />
+            </div>
+            <div class="color-item-desc">
+              <span class="color-hex">#121826</span>
+              <span class="color-meta">RGB: 18, 24, 38</span>
+              <span class="color-meta">CMYK: 53, 37, 0, 85</span>
+            </div>
+          </div>
+          <!-- Blanco -->
+          <div class="color-item-card">
+            <div class="color-item-swatch swatch-primary-white">
+              <img src="img/isotipo-delanova.png" alt="Isotipo Delanova" class="color-item-iso" />
+            </div>
+            <div class="color-item-desc">
+              <span class="color-hex">#FFFFFF</span>
+              <span class="color-meta">RGB: 255, 255, 255</span>
+              <span class="color-meta">CMYK: 0, 0, 0, 0</span>
+            </div>
+          </div>
+        </div>
+        <div class="color-group-info-text info-text-light">
+          Los <strong>colores primarios</strong> son el núcleo de la identidad de <strong>DELANOVA</strong>. Deben utilizarse de manera constante y prioritaria en todos los materiales de comunicación para garantizar el reconocimiento de la marca. <strong>El contraste entre la energía del rojo y la sobriedad del azul marino crea una imagen profesional, confiable y altamente dinámica.</strong>
+        </div>
+      </div>
+
+      <!-- Secundarios -->
+      <div class="colores-box-group">
+        <h3 class="colores-sub-title">Secundarios</h3>
+        <div class="secundarios-grid">
+          <!-- Verde -->
+          <div class="sec-color-item">
+            <div class="sec-color-box" style="background-color: #10B981;"></div>
+            <div class="sec-color-details">
+              <strong class="sec-color-hex">#10B981</strong>
+              <span class="sec-color-rgb">R:16 G:185 B:129</span>
+              <span class="sec-color-cmyk">C:91 M:0 Y:30 K:27</span>
+            </div>
+          </div>
+          <!-- Crema / Beige -->
+          <div class="sec-color-item">
+            <div class="sec-color-box" style="background-color: #FFF7ED;"></div>
+            <div class="sec-color-details">
+              <strong class="sec-color-hex">#FFF7ED</strong>
+              <span class="sec-color-rgb">R:255 G:247 B:237</span>
+              <span class="sec-color-cmyk">C:0 M:3 Y:7 K:0</span>
+            </div>
+          </div>
+          <!-- Celeste -->
+          <div class="sec-color-item">
+            <div class="sec-color-box" style="background-color: #EFF6FF;"></div>
+            <div class="sec-color-details">
+              <strong class="sec-color-hex">#EFF6FF</strong>
+              <span class="sec-color-rgb">R:239 G:246 B:255</span>
+              <span class="sec-color-cmyk">C:6 M:4 Y:0 K:0</span>
+            </div>
+          </div>
+          <!-- Verde pastel / Menta -->
+          <div class="sec-color-item">
+            <div class="sec-color-box" style="background-color: #F0FDF4;"></div>
+            <div class="sec-color-details">
+              <strong class="sec-color-hex">#F0FDF4</strong>
+              <span class="sec-color-rgb">R:240 G:253 B:244</span>
+              <span class="sec-color-cmyk">C:5 M:0 Y:4 K:0</span>
+            </div>
+          </div>
+          <!-- Crema pastel -->
+          <div class="sec-color-item">
+            <div class="sec-color-box" style="background-color: #FEFCE8;"></div>
+            <div class="sec-color-details">
+              <strong class="sec-color-hex">#FEFCE8</strong>
+              <span class="sec-color-rgb">R:254 G:252 B:232</span>
+              <span class="sec-color-cmyk">C:0 M:1 Y:9 K:0</span>
+            </div>
+          </div>
+        </div>
+        <div class="color-group-info-text info-text-pastel">
+          Estos <strong>colores</strong> están diseñados para aportar flexibilidad y organización al sistema visual. <strong>Los tonos pastel</strong> se utilizan específicamente como fondos suaves para categorizar y diferenciar los distintos proyectos inmobiliarios sin competir con los colores primarios. <strong>El verde se reserva exclusivamente para denotar éxito</strong>, seguridad o acciones afirmativas.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+  4 · SISTEMA TIPOGRÁFICO
+══════════════════════════════════════════════════════ -->
+<section class="section s-dark dot-section" id="tipografia">
+  <canvas class="dots-canvas" id="tipoCanvas"></canvas>
+  <!-- Borde decorativo diagonal o perpendicular -->
+  <div class="typo-diagonal-decor"></div>
+  <div class="container">
+    <div class="sec-header sec-header-light">
+      <span class="sec-bar"></span>
+      <h2>SISTEMA TIPOGRÁFICO</h2>
+    </div>
+
+    <div class="typo-grid">
+      <!-- Inter -->
+      <div class="typo-card typo-card-dark">
+        <div class="typo-header-row">
+          <p class="typo-name" style="font-family:'Inter',sans-serif;">Inter</p>
+          <span class="typo-badge badge-green">PRINCIPAL</span>
+        </div>
+        
+        <div class="typo-spec-box-green">
+          <div class="typo-accent-indicator"></div>
+          <p class="typo-usage-instruction">
+            Úsala en titulares grandes, la palabra <strong>"DELANOVA"</strong> y mensajes de impacto (<strong>"¡GRAN OPORTUNIDAD!"</strong>). Transmite corporativismo y seguridad.
+          </p>
+          <div class="typo-sample-banner-green">
+            <h3>Terrenos en Virú</h3>
+            <p>Invierte en tu futuro hoy</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Montserrat -->
+      <div class="typo-card typo-card-mid">
+        <div class="typo-header-row">
+          <p class="typo-name typo-name-light" style="font-family:'Montserrat',sans-serif;">Montserrat</p>
+          <span class="typo-badge badge-outline">SECUNDARIA</span>
+        </div>
+
+        <div class="typo-spec-box-white">
+          <div class="typo-accent-indicator-white"></div>
+          <p class="typo-usage-instruction-white">
+            Úsala para <strong>"GRUPO INMOBILIARIO"</strong>, cuerpos de texto en infografías, descripciones y características de las propiedades.
+          </p>
+          <div class="typo-sample-banner-white">
+            <h4>Características del Lote:</h4>
+            <p>Lotes desde 120m2 con servicios básicos habilitados. Documentación en regla listos para entrega inmediata. Financiamiento directo sin intereses.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+  5 · REGLAS DE USO
+══════════════════════════════════════════════════════ -->
+<section class="section s-light" id="reglas">
+  <div class="container">
+    <div class="sec-header">
+      <span class="sec-bar"></span>
+      <h2>REGLAS DE USO</h2>
+    </div>
+
+    <!-- Zona rígida -->
+    <div class="rules-block">
+      <h3 class="rules-sub">Zona Rígida</h3>
+      <p class="rules-desc">El área de respeto mínima equivale al ancho del isotipo (x). Ningún elemento gráfico o tipográfico puede invadir esta zona.</p>
+      <div class="zona-row">
+        <!-- Versión horizontal -->
+        <div class="zona-item">
+          <div class="zona-box">
+            <div class="zona-guides">
+              <span class="zg zg-t"></span>
+              <span class="zg zg-b"></span>
+              <span class="zg zg-l"></span>
+              <span class="zg zg-r"></span>
+              <span class="zx zx-t">x</span>
+              <span class="zx zx-l">x</span>
+            </div>
+            <img src="img/imagotipo-a.png" alt="Logo horizontal" class="zona-logo" />
+          </div>
+          <span class="zona-caption">Versión horizontal</span>
+        </div>
+        <!-- Versión solo isotipo -->
+        <div class="zona-item">
+          <div class="zona-box zona-box-sm">
+            <div class="zona-guides">
+              <span class="zg zg-t"></span>
+              <span class="zg zg-b"></span>
+              <span class="zg zg-l"></span>
+              <span class="zg zg-r"></span>
+              <span class="zx zx-t">x</span>
+              <span class="zx zx-l">x</span>
+            </div>
+            <img src="img/isotipo-delanova.png" alt="Isotipo" class="zona-logo zona-logo-sm" />
+          </div>
+          <span class="zona-caption">Versión solo isotipo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Versiones Alternas -->
+    <div class="rules-block">
+      <h3 class="rules-sub">Versiones Alternas</h3>
+      <p class="rules-desc">Variantes de uso según fondo y formatos. Incluye colores planos y la adaptación del isotipo reemplazando la inicial.</p>
+      
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 32px;">
+        <!-- Positivo -->
+        <div style="background: var(--white); border: 1px solid rgba(21,28,47,.08); border-radius: var(--r); padding: 32px 20px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 20px;">
+          <img src="img/imagotipo-a.png" alt="Positivo" style="max-height: 40px; object-fit: contain;" />
+          <span style="font-size: .72rem; font-weight: 700; color: var(--gray); letter-spacing: 0.05em;">VERSIÓN ORIGINAL</span>
+        </div>
+        
+        <!-- Negativo (Blanco) -->
+        <div style="background: var(--dark); border-radius: var(--r); padding: 32px 20px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 20px;">
+          <img src="img/imagotipo-a.png" alt="Negativo" style="max-height: 40px; object-fit: contain; filter: brightness(0) invert(1);" />
+          <span style="font-size: .72rem; font-weight: 700; color: rgba(255,255,255,.7); letter-spacing: 0.05em;">VERSIÓN NEGATIVA</span>
+        </div>
+
+        <!-- Monocromo (Oscuro) -->
+        <div style="background: var(--gray-bg); border-radius: var(--r); padding: 32px 20px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 20px;">
+          <img src="img/imagotipo-a.png" alt="Monocromo" style="max-height: 40px; object-fit: contain; filter: brightness(0) drop-shadow(0 0 0 var(--dark));" />
+          <span style="font-size: .72rem; font-weight: 700; color: var(--gray); letter-spacing: 0.05em;">MONOCROMO OSCURO</span>
+        </div>
+
+        <!-- Isotipo Integrado -->
+        <div style="background: var(--white); border: 1px solid rgba(21,28,47,.08); border-radius: var(--r); padding: 32px 20px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 20px;">
+          <div style="display: flex; flex-direction: column; align-items: center;">
+            <div style="display: flex; align-items: center; justify-content: center; font-family: 'Inter', sans-serif; font-size: 1.8rem; font-weight: 800; color: var(--dark); letter-spacing: 0.02em; line-height: 1;">
+              <img src="img/isotipo-delanova.png" alt="D" style="height: 0.75em; margin-right: 4px; object-fit: contain;" />
+              ELANOVA
+            </div>
+            <div style="font-family: 'Inter', sans-serif; font-size: 0.55rem; font-weight: 400; color: var(--dark); letter-spacing: 0.04em; margin-top: 4px; margin-left: 20px;">
+              GRUPO INMOBILIARIO
+            </div>
+          </div>
+          <span style="font-size: .72rem; font-weight: 700; color: var(--gray); letter-spacing: 0.05em;">ISOTIPO COMO TEXTO</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Proporciones: correcto / incorrectos -->
+    <div class="rules-block">
+      <h3 class="rules-sub">Proporciones</h3>
+      <p class="rules-desc">Usa siempre el logo en sus proporciones originales. No lo estires, comprimas ni alteres de ninguna forma.</p>
+      <div class="prop-grid" style="margin-bottom: 32px;">
+        <!-- HORIZONTAL: Correcto -->
+        <div class="prop-item prop-correct">
+          <div class="prop-visual">
+            <img src="img/imagotipo-a.png" alt="Correcto" />
+          </div>
+          <div class="prop-label prop-label-ok">
+            <span class="prop-dot dot-green"></span> HORIZONTAL
+          </div>
+          <p class="prop-desc">Proporciones originales respetadas.</p>
+        </div>
+        <!-- HORIZONTAL: Incorrecto 1 -->
+        <div class="prop-item prop-wrong">
+          <div class="prop-visual">
+            <img src="img/imagotipo-a.png" alt="Incorrecto: estirado" style="transform:scaleY(1.5);" />
+          </div>
+          <div class="prop-label prop-label-err">
+            <span class="prop-dot dot-red"></span> INCORRECTO
+          </div>
+          <p class="prop-desc">No estirar verticalmente.</p>
+        </div>
+        <!-- HORIZONTAL: Incorrecto 2 -->
+        <div class="prop-item prop-wrong">
+          <div class="prop-visual">
+            <img src="img/imagotipo-a.png" alt="Incorrecto: aplastado" style="transform:scaleY(0.55);" />
+          </div>
+          <div class="prop-label prop-label-err">
+            <span class="prop-dot dot-red"></span> INCORRECTO
+          </div>
+          <p class="prop-desc">No aplastar horizontalmente.</p>
+        </div>
+        <!-- HORIZONTAL: Incorrecto 3 -->
+        <div class="prop-item prop-wrong">
+          <div class="prop-visual">
+            <img src="img/imagotipo-a.png" alt="Incorrecto: color" style="filter:hue-rotate(260deg) saturate(1.5);" />
+          </div>
+          <div class="prop-label prop-label-err">
+            <span class="prop-dot dot-red"></span> INCORRECTO
+          </div>
+          <p class="prop-desc">No alterar los colores corporativos.</p>
+        </div>
+      </div>
+
+      <!-- GRID VERTICAL -->
+      <div class="prop-grid">
+        <!-- VERTICAL: Correcto -->
+        <div class="prop-item prop-correct">
+          <div class="prop-visual" style="height: 160px;">
+            <div style="display: flex; flex-direction: column; gap: 8px; align-items: center;">
+              <img src="img/isotipo-delanova.png" alt="Isotipo" style="height: 60px; object-fit: contain;" />
+              <h1 style="font-family: 'Inter', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--dark); letter-spacing: 0.02em; margin: 0; line-height: 1;">DELANOVA</h1>
+            </div>
+          </div>
+          <div class="prop-label prop-label-ok">
+            <span class="prop-dot dot-green"></span> VERTICAL
+          </div>
+          <p class="prop-desc">Variante con el isotipo arriba.</p>
+        </div>
+        <!-- VERTICAL: Incorrecto 1 -->
+        <div class="prop-item prop-wrong">
+          <div class="prop-visual" style="height: 160px;">
+            <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; transform:scaleY(1.4);">
+              <img src="img/isotipo-delanova.png" alt="Isotipo" style="height: 60px; object-fit: contain;" />
+              <h1 style="font-family: 'Inter', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--dark); letter-spacing: 0.02em; margin: 0; line-height: 1;">DELANOVA</h1>
+            </div>
+          </div>
+          <div class="prop-label prop-label-err">
+            <span class="prop-dot dot-red"></span> INCORRECTO
+          </div>
+          <p class="prop-desc">No estirar verticalmente.</p>
+        </div>
+        <!-- VERTICAL: Incorrecto 2 -->
+        <div class="prop-item prop-wrong">
+          <div class="prop-visual" style="height: 160px;">
+            <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; transform:scaleX(1.4);">
+              <img src="img/isotipo-delanova.png" alt="Isotipo" style="height: 60px; object-fit: contain;" />
+              <h1 style="font-family: 'Inter', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--dark); letter-spacing: 0.02em; margin: 0; line-height: 1;">DELANOVA</h1>
+            </div>
+          </div>
+          <div class="prop-label prop-label-err">
+            <span class="prop-dot dot-red"></span> INCORRECTO
+          </div>
+          <p class="prop-desc">No aplastar horizontalmente.</p>
+        </div>
+        <!-- VERTICAL: Incorrecto 3 -->
+        <div class="prop-item prop-wrong">
+          <div class="prop-visual" style="height: 160px;">
+            <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; filter:hue-rotate(260deg) saturate(1.5);">
+              <img src="img/isotipo-delanova.png" alt="Isotipo" style="height: 60px; object-fit: contain;" />
+              <h1 style="font-family: 'Inter', sans-serif; font-size: 1.1rem; font-weight: 800; color: var(--dark); letter-spacing: 0.02em; margin: 0; line-height: 1;">DELANOVA</h1>
+            </div>
+          </div>
+          <div class="prop-label prop-label-err">
+            <span class="prop-dot dot-red"></span> INCORRECTO
+          </div>
+          <p class="prop-desc">No alterar los colores corporativos.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fondos correctos e incorrectos -->
+    <div class="rules-block">
+      <h3 class="rules-sub">Fondos permitidos</h3>
+      <p class="rules-desc">El logo debe contrastar claramente con el fondo. Solo se permiten los fondos corporativos.</p>
+      <div class="fondos-row">
+        <div class="fondo-item fondo-dark">
+          <img src="img/imagotipo-a.png" alt="" class="invert-white" />
+          <span>✓ Fondo oscuro</span>
+        </div>
+        <div class="fondo-item fondo-white">
+          <img src="img/imagotipo-a.png" alt="" />
+          <span>✓ Fondo blanco</span>
+        </div>
+        <div class="fondo-item fondo-red">
+          <img src="img/imagotipo-a.png" alt="" class="invert-white" />
+          <span>✓ Fondo rojo</span>
+        </div>
+        <div class="fondo-item fondo-bad">
+          <img src="img/imagotipo-a.png" alt="" style="opacity:.3;" />
+          <span>✗ Fondo inadecuado</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+  6 · COMPONENTES E ICONOGRAFÍA
+══════════════════════════════════════════════════════ -->
+<section class="comp-section" id="componentes">
+
+  <!-- Mitad superior: oscura — Sistema de Tarjetas -->
+  <div class="comp-dark dot-section">
+    <canvas class="dots-canvas" id="compCanvas"></canvas>
+    <div class="container">
+      <div class="sec-header sec-header-light">
+        <span class="sec-bar"></span>
+        <h2>COMPONENTES E ICONOGRAFÍA</h2>
+      </div>
+      <h3 class="comp-sub comp-sub-light">Sistema de Tarjetas</h3>
+      <p class="comp-desc comp-desc-light">Los contenedores de información siguen tres estilos base según el contexto de uso.</p>
+      <div class="cards-sys-row">
+        <div class="sys-card sys-card-dark">
+          <div class="sys-card-inner">
+            <div class="sys-card-dot"></div>
+            <div class="sys-card-lines">
+              <div class="sc-line"></div>
+              <div class="sc-line sc-short"></div>
+              <div class="sc-line"></div>
+            </div>
+          </div>
+          <span>Fondo oscuro</span>
+        </div>
+        <div class="sys-card sys-card-white">
+          <div class="sys-card-inner">
+            <div class="sys-card-dot sys-card-dot-red"></div>
+            <div class="sys-card-lines">
+              <div class="sc-line sc-line-dark"></div>
+              <div class="sc-line sc-line-dark sc-short"></div>
+              <div class="sc-line sc-line-dark"></div>
+            </div>
+          </div>
+          <span>Fondo blanco</span>
+        </div>
+        <div class="sys-card sys-card-outline">
+          <div class="sys-card-inner">
+            <div class="sys-card-dot sys-card-dot-outline"></div>
+            <div class="sys-card-lines">
+              <div class="sc-line sc-line-dim"></div>
+              <div class="sc-line sc-line-dim sc-short"></div>
+              <div class="sc-line sc-line-dim"></div>
+            </div>
+          </div>
+          <span>Transparente / borde</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mitad inferior: clara — Acentos Visuales (con marca de agua D) -->
+  <div class="comp-light">
+    <!-- Marca de agua -->
+    <div class="comp-watermark" aria-hidden="true">
+      <img src="img/isotipo-delanova.png" alt="" />
+    </div>
+    <div class="container comp-light-inner">
+      <h3 class="comp-sub">Acentos Visuales</h3>
+
+      <!-- Iconografía -->
+      <div class="acentos-group">
+        <p class="acentos-label">Iconografía</p>
+        <div class="icons-grid">
+          <!-- 1 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <p class="icon-name">Casa</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 2 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <p class="icon-name">Ubicación</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 3 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path></svg>
+            <p class="icon-name">Llave</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 4 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect><path d="M9 22v-4h6v4"></path><path d="M8 6h.01"></path><path d="M16 6h.01"></path><path d="M12 6h.01"></path><path d="M12 10h.01"></path><path d="M12 14h.01"></path><path d="M16 10h.01"></path><path d="M16 14h.01"></path><path d="M8 10h.01"></path><path d="M8 14h.01"></path></svg>
+            <p class="icon-name">Edificio</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 5 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            <p class="icon-name">Finanzas</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 6 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            <p class="icon-name">Contrato</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 7 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+            <p class="icon-name">Planos</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 8 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4v16"></path><path d="M2 8h18a2 2 0 0 1 2 2v10"></path><path d="M2 17h20"></path><path d="M6 8v9"></path></svg>
+            <p class="icon-name">Habitación</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 9 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 6.5 3.5a1.5 1.5 0 0 0-1-.5C4.683 3 4 3.683 4 4.5V17a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"></path><line x1="10" y1="5" x2="8" y2="7"></line><line x1="2" y1="12" x2="22" y2="12"></line><line x1="7" y1="19" x2="7" y2="21"></line><line x1="17" y1="19" x2="17" y2="21"></line></svg>
+            <p class="icon-name">Baños</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 10 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path><circle cx="7" cy="17" r="2"></circle><path d="M9 17h6"></path><circle cx="17" cy="17" r="2"></circle></svg>
+            <p class="icon-name">Cochera</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 11 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon><line x1="8" y1="2" x2="8" y2="18"></line><line x1="16" y1="6" x2="16" y2="22"></line></svg>
+            <p class="icon-name">Terreno</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 12 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <p class="icon-name">Contacto</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 13 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <p class="icon-name">Disponible</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 14 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <p class="icon-name">Horario</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 15 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <p class="icon-name">Búsqueda</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 16 -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            <p class="icon-name">Venta</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 17: Cámara de seguridad -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+            <p class="icon-name">Seguridad</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 18: Calles afirmadas -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22L8 2M20 22L16 2M12 22l0-4M12 14l0-4M12 6l0-4"/></svg>
+            <p class="icon-name">Calles</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 19: Servicio de luz -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <p class="icon-name">Luz</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 20: Servicio de agua -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            <p class="icon-name">Agua</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 21: Vigilante -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 22v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/>
+              <circle cx="11" cy="11" r="4"/>
+              <path d="M7 8l1-3h6l1 3"/>
+              <path d="M5 8h12"/>
+              <path d="M14.5 12h2.5v2h-2.5z"/>
+            </svg>
+            <p class="icon-name">Vigilante</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 22: Teléfono -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.6a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 3h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              <!-- Ondas de llamada entrante -->
+              <path d="M14.05 2a9 9 0 0 1 8 7.94"/>
+              <path d="M14.05 6a5 5 0 0 1 4 4"/>
+            </svg>
+            <p class="icon-name">Teléfono</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 23: Plusvalía / Aumento de valor -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 6l-9.5 9.5-5-5L1 18"/>
+              <path d="M17 6h6v6"/>
+            </svg>
+            <p class="icon-name">Plusvalía</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 24: Etapa de preventa -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <circle cx="12" cy="14" r="3"/>
+              <path d="M12 12.5v1.5l1 1"/>
+            </svg>
+            <p class="icon-name">Preventa</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 25: Oportunidad de inversión -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <circle cx="12" cy="12" r="6"/>
+              <circle cx="12" cy="12" r="2"/>
+            </svg>
+            <p class="icon-name">Inversión</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 26: Seguridad para ti y tu familia -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M8 11l4-3 4 3v4h-8z"/>
+            </svg>
+            <p class="icon-name">Familia</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 27: Colegio -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 22v-4a2 2 0 1 0-4 0v4"/>
+              <path d="m18 10 4 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8l4-2"/>
+              <path d="M18 5v17"/>
+              <path d="m4 6 8-4 8 4"/>
+              <path d="M6 5v17"/>
+              <circle cx="12" cy="9" r="2"/>
+            </svg>
+            <p class="icon-name">Colegio</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 28: Parque -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7H17z"/>
+              <path d="M12 22v-3"/>
+            </svg>
+            <p class="icon-name">Parque</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+            </div>
+          </div>
+          <!-- 29: Celular -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+              <line x1="12" y1="18" x2="12.01" y2="18"/>
+            </svg>
+            <p class="icon-name">Celular</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 30: Laptop -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/>
+            </svg>
+            <p class="icon-name">Laptop</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 31: Moto -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 16a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm14 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6z M8 19h8 M6 16l2-6h5l2 6 M11 10V6l4-2"/>
+            </svg>
+            <p class="icon-name">Moto</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 32: Avión -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 2L11 13"/>
+              <path d="M22 2l-7 20-4-9-9-4z"/>
+            </svg>
+            <p class="icon-name">Avión</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 33: Carro -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+              <circle cx="7" cy="17" r="2"/>
+              <path d="M9 17h6"/>
+              <circle cx="17" cy="17" r="2"/>
+            </svg>
+            <p class="icon-name">Carro</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 34: Maletas -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="6" y="8" width="12" height="14" rx="2" ry="2"/>
+              <path d="M8 8V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v4"/>
+              <line x1="10" y1="12" x2="10" y2="18"/>
+              <line x1="14" y1="12" x2="14" y2="18"/>
+            </svg>
+            <p class="icon-name">Maletas</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+          <!-- 35: Calendario -->
+          <div class="icon-card">
+            <svg class="main-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+            <p class="icon-name">Calendario</p>
+            <div class="icon-actions">
+              <button class="icon-action-btn" title="Copiar SVG" onclick="copyIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg></button>
+              <button class="icon-action-btn" title="Descargar SVG" onclick="downloadIconSvg(this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Botones -->
+      <div class="acentos-group">
+        <p class="acentos-label">Botones</p>
+        <div class="btns-row">
+          <button class="ac-btn ac-btn-primary">Ver Proyecto →</button>
+          <button class="ac-btn ac-btn-dark">📞 +51 946 123 456</button>
+          <button class="ac-btn ac-btn-outline">Más información</button>
+          <button class="ac-btn ac-btn-ghost">Contactar agente</button>
+        </div>
+      </div>
+
+      <!-- Etiquetas de estado -->
+      <div class="acentos-group">
+        <p class="acentos-label">Etiquetas de estado</p>
+        <div class="tags-row">
+          <span class="ac-tag tag-green">Disponible</span>
+          <span class="ac-tag tag-yellow">Reservado</span>
+          <span class="ac-tag tag-red">Vendido</span>
+          <span class="ac-tag tag-white">Próximamente</span>
+          <span class="ac-tag tag-blue">En construcción</span>
+        </div>
+      </div>
+
+    </div><!-- /comp-light-inner -->
+  </div><!-- /comp-light -->
+
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+  7 · FOOTER
+══════════════════════════════════════════════════════ -->
+<footer class="footer dot-section" id="footer">
+  <canvas class="dots-canvas" id="footerCanvas"></canvas>
+  <div class="footer-inner">
+    <img src="img/imagotipo-a.png" alt="Delanova Grupo Inmobiliario" class="footer-logo invert-white" />
+    <div class="footer-socials">
+      <!-- Facebook -->
+      <a href="#" class="soc-ico" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <!-- Instagram -->
+      <a href="#" class="soc-ico" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <!-- WhatsApp -->
+      <a href="#" class="soc-ico" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      </a>
+    </div>
+    <p class="footer-copy">© 2024 Delanova Grupo Inmobiliario · Todos los derechos reservados</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
